@@ -1,9 +1,7 @@
 name: Update Threat Ops Center
 
 on:
-  schedule:
-    # Runs daily at 06:00 UTC
-    - cron: '0 6 * * *'
+  # Daily schedule removed Dec 2026: Censys Legacy Search (API v2) is decommissioned and the README no longer embeds the image.
   workflow_dispatch: # Allow manual trigger
 
 permissions:
