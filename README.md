@@ -60,7 +60,7 @@ Active coordinated-disclosure patches submitted upstream to Google and OSS proje
 |:--|:--|:--|:--|
 | `tflite::Verify()` regression tests for the uint64 external-offset wrap | [google-ai-edge/LiteRT](https://github.com/google-ai-edge/LiteRT) | In review | [PR #10223](https://github.com/google-ai-edge/LiteRT/pull/10223) |
 | ADK `CallerPrincipal` gate for human-in-the-loop confirmations | [google/adk-python](https://github.com/google/adk-python) | Open · maintainers plan a different design | [PR #7134](https://github.com/google/adk-python/pull/7134) |
-| Genkit dev server: control endpoints refuse cross-site and DNS-rebinding requests | [genkit-ai/genkit](https://github.com/genkit-ai/genkit) | In review | [PR #5803](https://github.com/genkit-ai/genkit/pull/5803) |
+| Genkit dev server: control endpoints refuse cross-site and DNS-rebinding requests | [genkit-ai/genkit](https://github.com/genkit-ai/genkit) | Consolidated into maintainer PR · co-authored · in review | [PR #7699](https://github.com/genkit-ai/genkit/pull/7699) · supersedes [PR #5803](https://github.com/genkit-ai/genkit/pull/5803) |
 | Resize Images extension: sharp ^0.35.5 and a libvips loader allowlist matching the supported content types | [firebase/extensions](https://github.com/firebase/extensions) | In review | [PR #3247](https://github.com/firebase/extensions/pull/3247) |
 | Functions Framework for Node.js: trust one proxy hop by default instead of every `X-Forwarded-*` value | [GoogleCloudPlatform/functions-framework-nodejs](https://github.com/GoogleCloudPlatform/functions-framework-nodejs) | In review | [#807](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/issues/807) · [PR #808](https://github.com/GoogleCloudPlatform/functions-framework-nodejs/pull/808) |
 
